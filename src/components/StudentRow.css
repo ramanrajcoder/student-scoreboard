@@ -1,0 +1,111 @@
+.student-row {
+  display: grid;
+  grid-template-columns: 1fr 80px 120px 160px;
+  padding: 0 16px;
+  border-bottom: 1px solid #0a1612;
+  align-items: center;
+  border-left: 2px solid transparent;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.student-row:hover {
+  border-left-color: rgba(0, 229, 160, 0.25);
+  background: #0b1513;
+}
+
+.student-row:last-child {
+  border-bottom: none;
+}
+
+.row-name {
+  font-size: 13px;
+  color: #c0d8d8;
+  padding: 16px 0;
+  letter-spacing: 1px;
+}
+
+.row-score {
+  font-size: 14px;
+  font-weight: bold;
+  color: #f0a040;
+}
+
+/* Pass / Fail badge */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  border: 1px solid;
+}
+
+.status-badge::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.badge-pass {
+  color: #00e5a0;
+  border-color: rgba(0, 229, 160, 0.25);
+  background: rgba(0, 229, 160, 0.06);
+}
+
+.badge-pass::before {
+  background: #00e5a0;
+  box-shadow: 0 0 4px #00e5a0;
+}
+
+.badge-fail {
+  color: #ff4455;
+  border-color: rgba(255, 68, 85, 0.25);
+  background: rgba(255, 68, 85, 0.06);
+}
+
+.badge-fail::before {
+  background: #ff4455;
+  box-shadow: 0 0 4px #ff4455;
+}
+
+/* Update controls */
+.row-update {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.update-input {
+  width: 56px;
+  background: #0d1a16;
+  border: 1px solid #0d2a22;
+  color: #c0d8d8;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 12px;
+  padding: 5px 8px;
+  outline: none;
+}
+
+.update-input:focus {
+  border-color: rgba(0, 229, 160, 0.4);
+}
+
+.save-btn {
+  background: transparent;
+  border: 1px solid #0d2a22;
+  color: #446655;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.save-btn:hover {
+  border-color: rgba(0, 229, 160, 0.4);
+  color: #00e5a0;
+}

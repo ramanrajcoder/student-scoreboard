@@ -1,0 +1,77 @@
+.form-section {
+  margin: 0 40px 24px;
+  border: 1px solid #0d2a22;
+  background: #080e0e;
+}
+
+.form-section-header {
+  padding: 8px 16px;
+  border-bottom: 1px solid #0d2a22;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.form-label {
+  color: #00e5a0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-label::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #00e5a0;
+  box-shadow: 0 0 6px #00e5a0;
+}
+
+.form-right {
+  color: #446655;
+}
+
+.add-form {
+  display: flex;
+}
+
+.form-input {
+  flex: 1;
+  background: #080e0e;
+  border: none;
+  border-right: 1px solid #0d2a22;
+  color: #c0d8d8;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 13px;
+  padding: 14px 18px;
+  outline: none;
+  letter-spacing: 1px;
+}
+
+.form-input::placeholder {
+  color: #2a4a40;
+}
+
+.form-input:focus {
+  background: #0b1513;
+}
+
+.form-add-btn {
+  background: rgba(0, 229, 160, 0.13);
+  border: none;
+  color: #00e5a0;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 13px;
+  letter-spacing: 2px;
+  padding: 14px 28px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.form-add-btn:hover {
+  background: rgba(0, 229, 160, 0.25);
+}

@@ -1,0 +1,35 @@
+.header {
+  padding: 28px 40px 0;
+  border-bottom: 1px solid #0d2a22;
+  margin-bottom: 28px;
+}
+
+.header-tagline {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #00e5a0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.header-tagline::before {
+  content: '';
+  display: inline-block;
+  width: 28px;
+  height: 2px;
+  background: #00e5a0;
+}
+
+.header-title {
+  font-family: 'Orbitron', monospace;
+  font-size: 46px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  line-height: 1;
+  padding-bottom: 20px;
+}
+
+.title-white { color: #ffffff; }
+.title-cyan  { color: #00e5a0; }
